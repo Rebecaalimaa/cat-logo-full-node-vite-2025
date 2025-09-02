@@ -1,0 +1,15 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Courier New', Courier, monospace;
+}
+
+:root{
+  --c1: #A3D9A5;
+  --c2: #E1F3E0;
+  --c3: #F0F8F0;
+  --c4: #1E5128;
+  --t1: rgba(255, 255, 255, 0.5);
+  --t2: rgba(0, 0, 0, 0.5);
+}
